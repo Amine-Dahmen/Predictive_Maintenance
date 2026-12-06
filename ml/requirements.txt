@@ -1,6 +1,6 @@
 # Service de prédiction (image Docker) et entraînement
 numpy==2.5.4
-pandas==3.1.1
+pandas==3.1.2
 scikit-learn==1.9.1
 joblib==1.6.0
 fastapi==0.162.5
